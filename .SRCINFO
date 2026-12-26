@@ -1,0 +1,20 @@
+pkgbase = rf-stack-update
+	pkgdesc = Selective hourly updater for AI agents and priority developer tools with systemd user timer
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/haku-os/aur-stack-update
+	arch = any
+	license = MIT
+	depends = bash
+	depends = util-linux
+	depends = curl
+	depends = jq
+	optdepends = libnotify: desktop notifications on updates or failures
+	optdepends = mise: update agy, opencode and claude
+	optdepends = yay: update AUR packages
+	optdepends = npm: update @deepseek-ai/dsh
+	options = !debug
+	source = rf-stack-update-0.1.0.tar.gz::https://github.com/haku-os/aur-stack-update/archive/refs/tags/v0.1.0.tar.gz
+	sha256sums = dc2072be00a1026cb93b0114237578df31a940d9fa2d889e609793f6c5bbc6ac
+
+pkgname = rf-stack-update
