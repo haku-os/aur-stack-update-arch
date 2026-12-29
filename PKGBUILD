@@ -1,5 +1,5 @@
 pkgname=rf-stack-update
-pkgver=0.1.1
+pkgver=0.1.2
 pkgrel=1
 pkgdesc='Selective hourly updater for AI agents and priority developer tools with systemd user timer'
 arch=('any')
@@ -9,7 +9,7 @@ options=('!debug')
 depends=('bash' 'util-linux' 'curl' 'jq')
 optdepends=(
   'libnotify: desktop notifications on updates or failures'
-  'mise: update agy, opencode and claude'
+  'mise: update agy and opencode'
   'yay: update AUR packages'
   'npm: update @deepseek-ai/dsh'
 )
@@ -17,7 +17,7 @@ source=(
   "${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 sha256sums=(
-  '9756feb9d0baad7df2ef388fd91cf23f3c46122fd9390997941b8249851b5dd0'
+  'b0c10c0ec59ba69f2f8fc5a88f2ac65acace8dceba01de82a1a7dcfc1db285e2'
 )
 
 package() {
