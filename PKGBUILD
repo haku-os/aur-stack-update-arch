@@ -1,5 +1,5 @@
 pkgname=rf-stack-update
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc='Selective hourly updater for AI agents and priority developer tools with systemd user timer'
 arch=('any')
@@ -17,7 +17,7 @@ source=(
   "${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 )
 sha256sums=(
-  'dc2072be00a1026cb93b0114237578df31a940d9fa2d889e609793f6c5bbc6ac'
+  '9756feb9d0baad7df2ef388fd91cf23f3c46122fd9390997941b8249851b5dd0'
 )
 
 package() {
