@@ -1,9 +1,9 @@
 pkgname=rf-stack-update
 pkgver=0.1.2
-pkgrel=1
+pkgrel=2
 pkgdesc='Selective hourly updater for AI agents and priority developer tools with systemd user timer'
 arch=('any')
-url='https://github.com/haku-os/aur-stack-update'
+url='https://github.com/robert-flo/aur-stack-update'
 license=('MIT')
 options=('!debug')
 depends=('bash' 'util-linux' 'curl' 'jq')
